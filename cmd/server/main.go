@@ -48,7 +48,7 @@ func main() {
 	mux.HandleFunc("GET /", index)
 	mux.Handle("GET /api/f", middleware.RateLimit(fixed, "fixed:/api/f", http.HandlerFunc(index)))
 	mux.Handle("GET /api/s", middleware.RateLimit(slideWindow, "slide:/api/s", http.HandlerFunc(index)))
-	mux.Handle("GET /api/t", middleware.RateLimit(tokenBucket, "slide:/api/t", http.HandlerFunc(index)))
+	mux.Handle("GET /api/t", middleware.RateLimit(tokenBucket, "token:/api/t", http.HandlerFunc(index)))
 
 	port := config.Load().Port
 	if port == "" {
