@@ -1,0 +1,36 @@
+# Binaries / build artifacts
+/bin/
+/server
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Test coverage
+*.cover
+coverage.out
+coverage.html
+
+# Environment / secrets (keep the template)
+.env
+.env.*
+!.env.example
+
+# Logs / temp
+*.log
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
